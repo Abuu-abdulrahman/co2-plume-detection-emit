@@ -1,0 +1,40 @@
+# Large data files, downloaded separately (see README)
+*.nc
+*.tif
+*.tiff
+*.json
+*.h5
+*.hdf5
+*.zip
+
+# HITRAN line-data download folder
+hitran_data/
+
+# MATLAB session and cache files
+*.asv
+*.autosave
+*.mat
+!results/*.mat
+slprj/
+*.slxc
+
+# Python caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Credentials and local settings (never commit)
+.netrc
+_netrc
+*.env
+secrets*
+credentials*
+
+# Office and temporary files
+~$*
+*.tmp
+Thumbs.db
+desktop.ini
+
+# Generated figures are kept in results/figures; keep them tracked
+# (no rule here excludes them)
