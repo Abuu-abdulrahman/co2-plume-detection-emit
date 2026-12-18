@@ -1,0 +1,11 @@
+id,requirement,result
+R1,"CIBR recovers injected depth exactly",PASS
+R2,"Matched filter: separation, brightness-only null, window-confined target",PASS
+R3,"Radiance-ratio contrast regression (0.0685 +/- 0.0005)",PASS
+R4,"Radiance-ratio plume above all 8 controls",PASS
+R5,"Injection slope, radiance ratio in [0.90, 1.10]",PASS
+R6,"Injection slope, reflectance in [0.90, 1.10]",PASS
+R7,"CO2 target: max window band depth in [1.6e-3, 1.8e-3]",PASS
+R8,"Matched filter stable across k-means seeds (range < 0.01)",PASS
+R9,"CO2 calibration recovers columns above 100,000 ppm*m within 10%",MANUAL
+R10,"CH4 calibration recovers 1,000-10,000 ppm*m within 10%",MANUAL
